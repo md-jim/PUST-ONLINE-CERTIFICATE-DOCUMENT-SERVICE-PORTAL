@@ -1,0 +1,20 @@
+// Human-readable summary of role-based access. The ENFORCED rules live in services/permissions.js.
+export const PERMISSION_MATRIX = [
+  ['View applications', 'All', 'Own department', 'Own office'],
+  ['Manage students (create / edit / deactivate)', '✓', 'View only (own department)', '–'],
+  ['Manage departments & offices', '✓', '–', '–'],
+  ['Manage officers & roles', '✓', '–', '–'],
+  ['Manage document services & workflows', '✓', '–', '–'],
+  ['Manage notices', '✓', '–', '–'],
+  ['Reports & analytics', 'All', 'Own department', 'Own office'],
+  ['Audit logs & settings', '✓', '–', '–'],
+  ['Verify academic information', '✓', '✓', '–'],
+  ['Department approval / recommendation', '✓', '✓', '–'],
+  ['Request correction', '✓', '✓', '✓'],
+  ['Post progress update', '✓', '✓', '✓'],
+  ['Verify clearance & supporting documents', '✓', '–', '✓'],
+  ['Manage payment placeholders', '✓', '–', '✓'],
+  ['Update document processing & collection status', '✓', '–', '✓'],
+  ['Assign officers & forward to other units', '✓', '✓', '✓'],
+  ['Final approval, rejection & status override', '✓', '–', '–'],
+]
